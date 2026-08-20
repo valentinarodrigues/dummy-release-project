@@ -50,7 +50,7 @@
 
 * expand README with full automation reference ([18034f8](https://github.com/valentinarodrigues/dummy-release-project/commit/18034f80857f753341fc7d2642197e82ffa677df))
 
-## [0.2.0](https://github.com/valentinarodrigues/dummy-release-project/compare/dummy-release-project-v0.1.0...dummy-release-project-v0.2.0) (2026-03-15)
+## [0.2.0](https://github.com/valentinarodrigues/dummy-release-project/compare/e760819509ba792e6c2199ef3ff8973deb741612...dummy-release-project-v0.2.0) (2026-03-15)
 
 
 ### Features
