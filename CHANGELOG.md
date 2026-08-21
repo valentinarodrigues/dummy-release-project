@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.1](https://github.com/valentinarodrigues/dummy-release-project/compare/dummy-release-project-v0.5.0...dummy-release-project-v0.5.1) (2026-08-21)
+
+
+### Documentation
+
+* fix broken 0.2.0 compare link in CHANGELOG ([11d6f79](https://github.com/valentinarodrigues/dummy-release-project/commit/11d6f79be3cb45e72c4dc7a8237e335af2292b55))
+
 ## [0.5.0](https://github.com/valentinarodrigues/dummy-release-project/compare/dummy-release-project-v0.4.0...dummy-release-project-v0.5.0) (2026-03-23)
 
 
